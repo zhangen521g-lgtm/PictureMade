@@ -51,7 +51,7 @@ jobs:
 
           platforms = {
               "windows": "windows-latest",
-              # Ubuntu 26.04 static OpenSSL dependencies break bundled libarchive.
+              
           }
           selected = {}
           if os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch":
