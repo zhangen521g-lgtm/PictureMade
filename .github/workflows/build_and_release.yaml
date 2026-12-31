@@ -51,7 +51,6 @@ jobs:
 
           platforms = {
               "windows": "windows-latest",
-              
           }
           selected = {}
           if os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch":
